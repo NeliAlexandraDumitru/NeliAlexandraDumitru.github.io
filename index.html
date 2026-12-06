@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">  
+<html lang="es" class="scroll-smooth">  
 <head>  
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -33,7 +33,8 @@
             </nav>
         </header>
         <!-- El main contiene el contenido principal de la página -->
-        <main class="max-w-6xl mx-auto px-6 py-24 md:py-36">  
+        <main>
+        <section id="inicio" class="max-w-6xl mx-auto px-6 py-24 md:py-36"> 
             <p class="font-codigo text-xs tracking-widest uppercase text-oliva">Nº 01 — Portafolio</p>
 
             <h1 class="mt-6 font-titulo text-6xl md:text-8xl leading-none">
@@ -43,7 +44,7 @@
 
             <div class="mt-10 w-24 border-t border-chocolate/30"></div>
 
-            <p class="mt-10 max-w-xl font-subtitulo text-lg italic text-chocolate/80">
+            <p class="mt-10 max-w-xl font-subtitulo text-lg italic text-chocolate/80 text-justify hyphens-auto">
                 Soy Neli, estudiante de Desarrollo de Aplicaciones Multiplataforma.
                 Me interesan el dibujo, la costura, la moda y los idiomas, y busco
                 que todo lo que programo tenga esa misma atención al detalle.
@@ -52,6 +53,52 @@
             <a href="#proyectos" class="inline-block mt-12 bg-burdeos text-marfil px-8 py-3 text-sm tracking-wide rounded-sm hover:bg-chocolate transition-colors">
                 Ver proyectos
             </a>
+        </section>
+
+        <section id="sobre-mi" class="max-w-6xl mx-auto px-6 py-24 border-t border-chocolate/20">
+             <p class="font-codigo text-xs tracking-widest uppercase text-oliva">Nº 02 — Sobre mí</p>
+
+            <div class="mt-10 grid gap-12 md:grid-cols-12">
+
+                <!-- Columna izquierda: título y foto -->
+                <div class="md:col-span-5">
+                    <h2 class="font-titulo text-5xl leading-tight">
+                        Curiosa<br>
+                        <span class="italic text-burdeos">por naturaleza</span>
+                    </h2>
+
+                    <figure class="mt-10">
+                        <img src="img/neli.jpg" alt="Retrato de Neli Dumitru" class="w-full aspect-[3/4] object-cover sepia-20">
+                    </figure>
+                </div>
+
+                <!-- Columna derecha: texto y datos -->
+                <div class="md:col-span-7 md:col-start-6 md:pt-24 space-y-6 text-lg leading-relaxed text-justify">
+
+                    <p>Estudio segundo de Desarrollo de Aplicaciones Multiplataforma en Zaragoza. Empecé a programar porque soy una persona muy curiosa, nunca me ha bastado con aprender de un solo ámbito.</p>
+
+                    <p>Me gusta que mis ideas tomen forma, ya sea en un dibujo, en una prenda o en una aplicación. Igual que las manualidades, el código convierte lo que imagino en algo tangible, y esa es la parte de programar que más disfruto.</p>
+
+                    <p>Ahora mismo busco prácticas donde seguir aprendiendo y, al terminar el ciclo, la oportunidad de incorporarme a un equipo.</p>
+
+                    <dl class="pt-6 text-sm">
+                        <div class="flex justify-between py-3 border-b border-chocolate/20">
+                            <dt class="font-codigo text-xs tracking-widest uppercase text-oliva">Ciudad</dt>
+                            <dd>Zaragoza</dd>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-chocolate/20">
+                            <dt class="font-codigo text-xs tracking-widest uppercase text-oliva">Formación actual</dt>
+                            <dd>2º DAM</dd>
+                        </div>
+                        <div class="flex justify-between py-3 border-b border-chocolate/20">
+                            <dt class="font-codigo text-xs tracking-widest uppercase text-oliva">Busco</dt>
+                            <dd>Prácticas</dd>
+                        </div>
+                    </dl>
+
+                </div>
+            </div>
+        </section>
         </main>
         
     </body>
