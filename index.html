@@ -4,15 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Neli Alexandra Dumitru - Portafolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&family=JetBrains+Mono&family=Lora:ital@0;1&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <style type="text/tailwindcss"> 
+            @theme {
+                --color-marfil: #F5F0E6;
+                --color beige: #DED1BE;
+                --color-burdeos: #722F40;
+                --color-oliva: #485544;
+                --color-chocolate: #302B28;
+
+                --font-titulo: "Cormorant Garamond", serif;
+                --font-subtitulo: "Lora", serif;
+                --font-texto: "Inter", sans-serif;
+                --font-codigo: "JetBrains Mono", monospace;
+            }
+        </style>
     </head>
-    <body class="bg-stone-50 text-stone-800">
+    <body class="bg-marfil text-chocolate font-texto">
+        <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between border-b border-chocolate/20">
+            <a href="#" class="font-titulotext-2xl italic">N·D</a>
+            <nav class="flex gap-6 md:gap-8 text-sm">
+                <a href="#sobre-mi" class="hover:text-burdeos transition-colors">Sobre mí</a>
+                <a href="#proyectos" class="hover:text-burdeos transition-colors">Proyectos</a>
+                <a href="#contacto" class="hover:text-burdeos transition-colors">Contacto</a>
+            </nav>
+        </header>
         <!-- El main contiene el contenido principal de la página -->
-        <main class="min-h-screen flex flec-col items center justify-center text-center px-6">  
-            <h1 class="text-3xl font-bold">Hola, soy Neli Alexandra Dumitru</h1>
-            <p class="mt-4 text-md text-stone-600">Estudiante de DAM. Aquí subiré mis proyectos personales</p>
-            <!-- El enlace lleva a la sección de proyectos -->
-            <a href="#proyectos" class="mt-8 bg-sky-500 text-white px-6 py-3 rounded-full hover:bg-sky-600"></a>
+        <main class="max-w-6xl mx-auto px-6 py-24 md:py-36">  
+            <p class="font-codigo text-xs tracking-widest uppercase text-oliva">Nº 01 — Portafolio</p>
+
+            <h1 class="mt-6 font-titulo text-6xl md:text-8xl leading-none">
+                Entre el arte<br>
+                <span class="italic text-burdeos">y el código</span>
+            </h1>
+
+            <div class="mt-10 w-24 border-t border-chocolate/30"></div>
+
+            <p class="mt-10 max-w-xl font-subtitulo text-lg italic text-chocolate/80">
+                Soy Neli, estudiante de Desarrollo de Aplicaciones Multiplataforma.
+                Me interesan el dibujo, la costura, la moda y los idiomas, y busco
+                que todo lo que programo tenga esa misma atención al detalle.
+            </p>
+
+            <a href="#proyectos" class="inline-block mt-12 bg-burdeos text-marfil px-8 py-3 text-sm tracking-wide rounded-sm hover:bg-chocolate transition-colors">
+                Ver proyectos
+            </a>
         </main>
         
     </body>
